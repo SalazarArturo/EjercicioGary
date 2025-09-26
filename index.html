@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Lista de quehaceres</title>
+</head>
+<body>
+    <main id="main_container">
+         <h1>To do List</h1>
+        <form id="formulario_tareas">
+            <input type="text" name="tarea" id="inp_tarea">
+            <input type="submit" value="Add">
+            <div id="msjError"></div>
+        </form>
+        <section id="seccion_tareas_container">
+            <h2>Task List</h2>
+            <ul id="task_list"> 
+               
+            </ul>
+        </section>
+        <section id="score">
+            <p>pendientes<span id="contador_incompletado"></span></p>
+        </section>
+    </main>
+    <script src="js/script.js"></script>
+</body>
+</html>

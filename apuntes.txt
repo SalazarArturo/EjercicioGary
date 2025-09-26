@@ -1,0 +1,24 @@
+la razon de solo utilizar un formulario es porque
+en la parte de abajo de la interfaz no es otro 
+formulario en si sino que solo es una representacion
+del arreglo de tareas que manejaremos, osea no son datos
+a enviar a algun tipo de servidor en todo caso el servidor
+deberia mostarnos esas tareas despues de agregarlas por parte del
+cliente, nuestro "servidor" y bd seran los storages del navegador, mas adelante veremos eso. Por ahora estamos viendo la parte de estructura y diseho
+
+aqui otro apunte: 
+padding: 0 auto; -> padding no admite valores auto, esto solo funciona con margin 
+las opciones que tengo para centrar el contenido en este caso texto en una caja en bloque seria usar la propiedad text-align: center
+tambien hubiera funcionado con padding pero al darle medidas fijas en casos como responsive se va todo a la shit 
+
+Cuando le diste margin-top al h1, no solo se separó el h1 de su padre (main_container), sino que ocurrió lo que se llama colapso de márgenes (margin collapsing).
+
+👉 Regla:
+Si un elemento hijo (tu h1) tiene un margin-top, ese margen se fusiona con el del padre si el padre no tiene borde, padding o contenido antes del hijo.
+Por eso parecía como si el main_container tuviera ese margen, cuando en realidad era el del h1 que colapsó hacia arriba.
+
+un input puede vivir tranquilamente fuera de un form, no se consideraria algo asi como incorrecto 
+
+list-style-type: none; -> para quitar los bullets de una lista desordenada
+
+los storages del navegador solo guardan Strings (datos serializados)

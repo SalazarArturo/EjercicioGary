@@ -1,0 +1,55 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    font-family: sans-serif;
+}
+body{
+    background-color: #FBE4BB;
+}
+#main_container{
+    background-color: #2A2220;
+    color: white;
+    width: 868px;
+    height: 500px;
+    margin: 81px auto 214px;
+    padding-top: 50px;
+}
+#main_container h1{
+    text-align: center;
+}
+#formulario_tareas{
+    width: fit-content;
+    margin: 57px auto;
+}
+h2{
+    width: fit-content;
+    margin: 0 auto;
+}
+#task_list{
+    width: 300px;
+    margin: 20px auto 0px;
+    list-style-type: none;
+    max-height: 150px; /* estas 2 propiedades para un scroll vertical -> max y overflow */
+    overflow-y: auto;  
+}
+.task{
+    margin-bottom: 20px;
+    border: 2px solid white;
+    display: flex;
+    justify-content: space-between;
+    border-radius: 5px;
+    height: 30px;
+    align-items: center;
+}
+#seccion_tareas_container{
+    width: fit-content;
+    margin: 0 auto 15px;
+    border-bottom: 2px solid blue;
+}
+#score{
+    display: flex;
+    width: 250px;
+    justify-content: space-between;
+    margin: 0 auto;
+}
